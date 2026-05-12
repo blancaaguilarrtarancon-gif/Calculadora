@@ -1,0 +1,14 @@
+def mostrar_menu():
+    print("\n--- CALCULADORA ---")
+    print("1. Sumar")
+while True:
+    mostrar_menu()
+    
+    opcion = input("Elige una opción: ")
+
+ num1 = float(input("Introduce el primer número: "))
+    num2 = float(input("Introduce el segundo número: "))
+    
+    # Cálculo
+    if opcion == "1":
+        resultado = num1 + num2
